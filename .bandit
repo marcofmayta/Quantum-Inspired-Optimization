@@ -1,0 +1,11 @@
+{
+  "assert_used": {
+    "skips": ["*/tests/*", "*_test.py", "test_*.py"]
+  },
+  "hardcoded_sql_string": {
+    "skips": ["*/tests/*"]
+  },
+  "hardcoded_bind_all": {
+    "skips": ["*/main.py"]
+  }
+}
