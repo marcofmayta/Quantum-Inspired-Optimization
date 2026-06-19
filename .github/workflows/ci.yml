@@ -112,7 +112,7 @@ jobs:
       run: ls -lh dist/
     
     - name: Upload artifacts
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v7
       with:
         name: python-packages
         path: dist/
